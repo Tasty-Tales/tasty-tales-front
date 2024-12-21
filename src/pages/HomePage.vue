@@ -1,6 +1,7 @@
 <script setup>
 import Navbar from "@/components/Navbar.vue"
 import Categories from "@/components/Categories.vue"
+import SimpleRecipes from "@/components/SimpleRecipes.vue"
 </script>
 
 <template>
@@ -51,6 +52,7 @@ import Categories from "@/components/Categories.vue"
                 <img src="@/assets/icons/badge-icon.svg" alt="Badge">
             </div>
         </div>
-        <categories class="mt-[140px]"/>
+        <categories/>
+        <simple-recipes/>
     </div>
 </template>

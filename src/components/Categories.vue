@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="relative ">
+    <div class="relative mt-[140px]">
         <div class="flex justify-between items-center w-full h-[58px]">
             <h4 class="text-[48px] font-semibold leading-[58.09px] tracking-[-0.04em] text-black">
                 Categories
