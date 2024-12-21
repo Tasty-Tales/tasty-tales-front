@@ -1,5 +1,6 @@
 <script setup>
 import Navbar from "@/components/Navbar.vue"
+import Categories from "@/components/Categories.vue"
 </script>
 
 <template>
@@ -38,7 +39,7 @@ import Navbar from "@/components/Navbar.vue"
                         <p class="text-[14px] font-medium leading-[16.94px]">15 March 2022</p>
                     </div>
                 </div>
-                <div class="w-[200px] h-[60px] absolute top-[545px] left-[360px] rounded-2xl bg-black flex items-center justify-center">
+                <div class="cursor-pointer w-[200px] h-[60px] absolute top-[545px] left-[360px] rounded-2xl bg-black flex items-center justify-center">
                     <p class="text-[14px] font-semibold leading-[16.94px] text-white">View Recipes</p>
                     <img src="@/assets/icons/play-circle.svg" alt="Play" class="ml-2">
                 </div>
@@ -50,5 +51,6 @@ import Navbar from "@/components/Navbar.vue"
                 <img src="@/assets/icons/badge-icon.svg" alt="Badge">
             </div>
         </div>
+        <categories class="mt-[140px]"/>
     </div>
 </template>
