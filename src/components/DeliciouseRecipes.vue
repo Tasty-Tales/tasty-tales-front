@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="w-[1280px] h-full">
+    <div class="w-[1280px] h-full mt-[150px]">
         <div class="flex justify-between ml-8 mt-[40px]">
             <div class="w-[507px] h-[116px]">
                 <h4 class="text-[48px] font-semibold leading-[58.09px] tracking-[-0.04em] text-left text-black">

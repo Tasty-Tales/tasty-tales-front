@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="w-full bg-custom-gradient flex flex-col items-center px-4">
+    <div class="w-full h-[964px] bg-custom-gradient flex flex-col items-center mt-[150px] px-4">
         <div class="max-w-[840px] flex justify-center items-center flex-col">
             <div class="w-full mt-[50px]">
                 <h4 class="text-[36px] md:text-[48px] text-black font-semibold leading-[48px] md:leading-[58.09px] tracking-[-0.04em] text-center">
@@ -30,6 +30,12 @@
             <div class="flex justify-center">
                 <img class="w-full h-auto" alt="Steak" src="@/assets/image/insatgram-steak.svg">
             </div>
+        </div>
+        <div class="w-[229px] h-[60px] rounded-[16px] mt-[100px] bg-black cursor-pointer flex items-center">
+                <p class="ml-[30px] text-white text-[14px] font-semibold leading-[16.94px] tracking-[-0.02em] text-left">
+                    Visit Our Instagram
+                </p>
+            <img src="@/assets/icons/instagram-white-icone.svg" alt="InstageammWhite" class="ml-6">
         </div>
     </div>
 </template>

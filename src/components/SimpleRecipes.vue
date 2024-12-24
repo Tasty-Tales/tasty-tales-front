@@ -20,9 +20,8 @@
         <div class=" mt-[50px]">
             <div
                 class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
-                <img alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]"
-                     src="@/assets/icons/red-heart.svg">
-                <img alt="Cheeseburger" class="w-[386px] h-[250px]" src="@/assets/image/cheeseburger.svg">
+                <img src="@/assets/icons/red-heart.svg" alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]">
+                <img src="@/assets/image/cheeseburger.svg" alt="Cheeseburger" class="w-full h-[250px]">
                 <div class="h-[64px] w-[352px] mt-7 ml-5">
                     <h4 class="text-[24px] text-black font-semibold leading-[32px] tracking-[-0.04em] text-left">
                         Big and Juicy Wagyu Beef Cheeseburger
@@ -30,13 +29,13 @@
                 </div>
                 <div class="flex ">
                     <div class="h-[24px] w-[107px] ml-5 mt-10 flex justify-between">
-                        <img alt="Time" src="@/assets/icons/timer-icon.svg">
+                        <img src="@/assets/icons/timer-icon.svg" alt="Time">
                         <p class="mt-1 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             30 Minutes
                         </p>
                     </div>
                     <div class="h-[24px] w-[74px] ml-5 mt-10 flex justify-between">
-                        <img alt="Fork" src="@/assets/icons/fork-knife-icon.svg">
+                        <img src="@/assets/icons/fork-knife-icon.svg" alt="Fork">
                         <p class="mt-1 ml-3 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             Snack
                         </p>
@@ -47,9 +46,8 @@
         <div class=" mt-[50px]">
             <div
                 class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
-                <img alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]"
-                     src="@/assets/icons/gray-heart.svg">
-                <img alt="Salmon" class="w-[386px] h-[250px]" src="@/assets/image/salmon.svg">
+                <img src="@/assets/icons/gray-heart.svg" alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]">
+                <img src="@/assets/image/salmon.svg" alt="Salmon" class="w-full h-[250px]">
                 <div class="h-[64px] w-[352px] mt-7 ml-5">
                     <h4 class="text-[24px] text-black font-semibold leading-[32px] tracking-[-0.04em] text-left">
                         Fresh Lime Roasted Salmon with Ginger Sauce
@@ -57,13 +55,13 @@
                 </div>
                 <div class="flex ">
                     <div class="h-[24px] w-[107px] ml-5 mt-10 flex justify-between">
-                        <img alt="Time" src="@/assets/icons/timer-icon.svg">
+                        <img src="@/assets/icons/timer-icon.svg" alt="Time">
                         <p class="mt-1 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             30 Minutes
                         </p>
                     </div>
                     <div class="h-[24px] w-[74px] ml-5 mt-10 flex justify-between">
-                        <img alt="Fork" src="@/assets/icons/fork-knife-icon.svg">
+                        <img src="@/assets/icons/fork-knife-icon.svg" alt="Fork">
                         <p class="mt-1 ml-3 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             Fish
                         </p>
@@ -72,11 +70,9 @@
             </div>
         </div>
         <div class=" mt-[50px]">
-            <div
-                class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
-                <img alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]"
-                     src="@/assets/icons/gray-heart.svg">
-                <img alt="Pancacke" class="w-[386px] h-[250px]" src="@/assets/image/pancake.svg">
+            <div class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
+                <img src="@/assets/icons/gray-heart.svg" alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]">
+                <img src="@/assets/image/pancake.svg" alt="Pancacke" class="w-full h-[250px]">
                 <div class="h-[64px] w-[352px] mt-7 ml-5">
                     <h4 class="text-[24px] text-black font-semibold leading-[32px] tracking-[-0.04em] text-left">
                         Strawberry Oatmeal Pancake with Honey Syrup
@@ -84,13 +80,13 @@
                 </div>
                 <div class="flex ">
                     <div class="h-[24px] w-[107px] ml-5 mt-10 flex justify-between">
-                        <img alt="Time" src="@/assets/icons/timer-icon.svg">
+                        <img src="@/assets/icons/timer-icon.svg" alt="Time">
                         <p class="mt-1 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             30 Minutes
                         </p>
                     </div>
                     <div class="h-[24px] w-[74px] ml-5 mt-10 flex justify-between">
-                        <img alt="Fork" src="@/assets/icons/fork-knife-icon.svg">
+                        <img src="@/assets/icons/fork-knife-icon.svg" alt="Fork">
                         <p class="mt-1 ml-3 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             Breakfast
                         </p>
@@ -99,11 +95,9 @@
             </div>
         </div>
         <div class=" mt-[50px]">
-            <div
-                class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
-                <img alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]"
-                     src="@/assets/icons/red-heart.svg">
-                <img alt="Salad" class="w-[386px] h-[250px]" src="@/assets/image/salad.svg">
+            <div class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
+                <img src="@/assets/icons/red-heart.svg" alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]">
+                <img src="@/assets/image/salad.svg" alt="Salad" class="w-full h-[250px]">
                 <div class="h-[64px] w-[352px] mt-7 ml-5">
                     <h4 class="text-[24px] text-black font-semibold leading-[32px] tracking-[-0.04em] text-left">
                         Fresh and Healthy Mixed Mayonnaise Salad
@@ -111,13 +105,13 @@
                 </div>
                 <div class="flex ">
                     <div class="h-[24px] w-[107px] ml-5 mt-10 flex justify-between">
-                        <img alt="Time" src="@/assets/icons/timer-icon.svg">
+                        <img src="@/assets/icons/timer-icon.svg" alt="Time">
                         <p class="mt-1 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             30 Minutes
                         </p>
                     </div>
                     <div class="h-[24px] w-[74px] ml-5 mt-10 flex justify-between">
-                        <img alt="Fork" src="@/assets/icons/fork-knife-icon.svg">
+                        <img src="@/assets/icons/fork-knife-icon.svg" alt="Fork">
                         <p class="mt-1 ml-3 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             Healthy
                         </p>
@@ -126,11 +120,9 @@
             </div>
         </div>
         <div class=" mt-[50px]">
-            <div
-                class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
-                <img alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]"
-                     src="@/assets/icons/gray-heart.svg">
-                <img alt="Meat" class="w-[386px] h-[250px]" src="@/assets/image/meatballs.svg">
+            <div class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
+                <img src="@/assets/icons/gray-heart.svg" alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]">
+                <img src="@/assets/image/meatballs.svg" alt="Meat" class="w-full h-[250px]">
                 <div class="h-[64px] w-[352px] mt-7 ml-5">
                     <h4 class="text-[24px] text-black font-semibold leading-[32px] tracking-[-0.04em] text-left">
                         Chicken Meatballs with Cream Cheese
@@ -138,13 +130,13 @@
                 </div>
                 <div class="flex ">
                     <div class="h-[24px] w-[107px] ml-5 mt-10 flex justify-between">
-                        <img alt="Time" src="@/assets/icons/timer-icon.svg">
+                        <img src="@/assets/icons/timer-icon.svg" alt="Time">
                         <p class="mt-1 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             30 Minutes
                         </p>
                     </div>
                     <div class="h-[24px] w-[74px] ml-5 mt-10 flex justify-between">
-                        <img alt="Fork" src="@/assets/icons/fork-knife-icon.svg">
+                        <img src="@/assets/icons/fork-knife-icon.svg" alt="Fork">
                         <p class="mt-1 ml-3 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             Meat
                         </p>
@@ -155,18 +147,16 @@
         <div class=" mt-[50px]">
             <div class="relative w-[400px] h-[434px] flex justify-center">
                 <div class="mt-10 absolute">
-                    <img alt="Advise" class="w-[117px] h-[60px]" src="@/assets/image/dont-foget.svg">
+                    <img src="@/assets/image/dont-foget.svg" alt="Advise" class="w-[117px] h-[60px]">
                 </div>
-                <img alt="Advise" class="absolute mt-[90px]" src="@/assets/image/advise-food.svg">
-                <img alt="Advise" src="@/assets/image/bg-advise.svg">
+                <img src="@/assets/image/advise-food.svg" alt="Advise" class="absolute mt-[90px]">
+                <img src="@/assets/image/bg-advise.svg" alt="Advise">
             </div>
         </div>
         <div class=" mt-[50px]">
-            <div
-                class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
-                <img alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]"
-                     src="@/assets/icons/red-heart.svg">
-                <img alt="Fruit" class="w-[386px] h-[250px]" src="@/assets/image/fruit-cake.svg">
+            <div class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
+                <img src="@/assets/icons/red-heart.svg" alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]">
+                <img src="@/assets/image/fruit-cake.svg" alt="Fruit" class="w-full h-[250px]">
                 <div class="h-[64px] w-[352px] mt-7 ml-5">
                     <h4 class="text-[24px] text-black font-semibold leading-[32px] tracking-[-0.04em] text-left">
                         Fruity Pancake with Orange & Blueberry
@@ -174,13 +164,13 @@
                 </div>
                 <div class="flex ">
                     <div class="h-[24px] w-[107px] ml-5 mt-10 flex justify-between">
-                        <img alt="Time" src="@/assets/icons/timer-icon.svg">
+                        <img src="@/assets/icons/timer-icon.svg" alt="Time">
                         <p class="mt-1 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             30 Minutes
                         </p>
                     </div>
                     <div class="h-[24px] w-[74px] ml-5 mt-10 flex justify-between">
-                        <img alt="Fork" src="@/assets/icons/fork-knife-icon.svg">
+                        <img src="@/assets/icons/fork-knife-icon.svg" alt="Fork">
                         <p class="mt-1 ml-3 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             Sweet
                         </p>
@@ -189,10 +179,8 @@
             </div>
         </div>
         <div class=" mt-[50px]">
-            <div
-                class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
-                <img alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]"
-                     src="@/assets/icons/gray-heart.svg">
+            <div class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
+                <img src="@/assets/icons/gray-heart.svg" alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]">
                 <img alt="Chicken" class="w-[386px] h-[250px]" src="@/assets/image/chicken-rice.svg">
                 <div class="h-[64px] w-[352px] mt-7 ml-5">
                     <h4 class="text-[24px] text-black font-semibold leading-[32px] tracking-[-0.04em] text-left">
@@ -201,13 +189,13 @@
                 </div>
                 <div class="flex ">
                     <div class="h-[24px] w-[107px] ml-5 mt-10 flex justify-between">
-                        <img alt="Time" src="@/assets/icons/timer-icon.svg">
+                        <img src="@/assets/icons/timer-icon.svg" alt="Time">
                         <p class="mt-1 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             30 Minutes
                         </p>
                     </div>
                     <div class="h-[24px] w-[74px] ml-5 mt-10 flex justify-between">
-                        <img alt="Fork" src="@/assets/icons/fork-knife-icon.svg">
+                        <img src="@/assets/icons/fork-knife-icon.svg" alt="Fork">
                         <p class="mt-1 ml-3 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             Snacke
                         </p>
@@ -216,11 +204,9 @@
             </div>
         </div>
         <div class=" mt-[50px]">
-            <div
-                class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
-                <img alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]"
-                     src="@/assets/icons/gray-heart.svg">
-                <img alt="Meat" class="w-[386px] h-[250px]" src="@/assets/image/meatballs.svg">
+            <div class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
+                <img src="@/assets/icons/gray-heart.svg" alt="Heart" class="absolute h-[48px] w-[48px] mt-[20px] ml-[310px]">
+                <img src="@/assets/image/meatballs.svg" alt="Meat" class="w-full h-[250px]">
                 <div class="h-[64px] w-[352px] mt-7 ml-5">
                     <h4 class="text-[24px] text-black font-semibold leading-[32px] tracking-[-0.04em] text-left">
                         The Creamiest Creamy Chicken and Salmon Pasta
@@ -228,13 +214,13 @@
                 </div>
                 <div class="flex ">
                     <div class="h-[24px] w-[107px] ml-5 mt-10 flex justify-between">
-                        <img alt="Time" src="@/assets/icons/timer-icon.svg">
+                        <img src="@/assets/icons/timer-icon.svg" alt="Time">
                         <p class="mt-1 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             30 Minutes
                         </p>
                     </div>
                     <div class="h-[24px] w-[74px] ml-5 mt-10 flex justify-between">
-                        <img alt="Fork" src="@/assets/icons/fork-knife-icon.svg">
+                        <img src="@/assets/icons/fork-knife-icon.svg" alt="Fork">
                         <p class="mt-1 ml-3 h-[17px] w-[73px] text-[14px] font-medium leading-[16.94px] tracking-[-0.02em] text-left text-[#00000099]">
                             Noodles
                         </p>
