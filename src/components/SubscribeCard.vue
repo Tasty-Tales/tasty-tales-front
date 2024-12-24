@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="flex justify-center items-center relative">
+    <div class="flex justify-center items-center relative mt-[50px]">
         <div class="w-[1280px] h-[442px] mt-[100px] flex justify-center rounded-[60px] bg-[#E7F9FD]">
             <div class="w-[620px] h-[282px] mt-[70px]">
                 <div class="w-[589px] h-[58px] flex justify-center">

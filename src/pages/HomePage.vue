@@ -2,6 +2,10 @@
 import Navbar from "@/components/Navbar.vue"
 import Categories from "@/components/Categories.vue"
 import SimpleRecipes from "@/components/SimpleRecipes.vue"
+import ChefComponent from "@/components/ChefComponent.vue"
+import InstagramComponent from "@/components/InstagramComponent.vue"
+import DeliciouseRecipes from "@/components/DeliciouseRecipes.vue"
+import SubscribeCard from "@/components/SubscribeCard.vue"
 </script>
 
 <template>
@@ -11,7 +15,7 @@ import SimpleRecipes from "@/components/SimpleRecipes.vue"
             <div class="w-[620px] h-[640px] rounded-l-[50px] relative bg-[#E7FAFE]">
                 <div class="w-[156px] h-[45px] absolute top-12 left-[60px] shadow-custom pl-4 bg-white rounded-[30px] flex items-center gap-4">
                     <img src="@/assets/icons/recipe.svg" alt="Recipe" class="w-5 h-5">
-                    <p class="text-[14px] font-semibold leading-[16.94px] tracking-[-0.02em] text-black">
+                    <p class="cursor-pointer text-[14px] font-semibold leading-[16.94px] tracking-[-0.02em] text-black">
                         Hot Recipes
                     </p>
                 </div>
@@ -48,11 +52,15 @@ import SimpleRecipes from "@/components/SimpleRecipes.vue"
             <div class="w-[660px] h-[640px]">
                 <img src="@/assets/icons/mask-group.svg" alt="Meat" class="w-full h-full rounded-r-[50px]">
             </div>
-            <div class="w-[150px] h-[150px] absolute top-[200px] left-[750px]">
+            <div class="w-[150px] h-[150px] absolute top-[200px] left-[600px]">
                 <img src="@/assets/icons/badge-icon.svg" alt="Badge">
             </div>
         </div>
         <categories/>
         <simple-recipes/>
+        <chef-component/>
+        <instagram-component/>
+        <deliciouse-recipes/>
+        <subscribe-card/>
     </div>
 </template>
