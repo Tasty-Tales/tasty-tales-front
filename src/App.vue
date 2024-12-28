@@ -1,9 +1,9 @@
 <script setup>
-import Navbar from '@/components/Navbar.vue'
+import ContactUs from "@/pages/ContactUs.vue"
 </script>
 
 <template>
     <div>
-        <Navbar />
+        <contact-us/>
     </div>
 </template>
