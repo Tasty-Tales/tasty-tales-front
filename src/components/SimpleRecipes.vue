@@ -16,7 +16,8 @@
             </p>
         </div>
     </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 mt-10">
+   <div class="flex justify-center">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mt-10">
         <div class=" mt-[50px]">
             <div
                 class="relative w-[400px] h-[434px] rounded-[30px] bg-gradient-to-b from-[rgba(231,249,253,0)] to-[#E7F9FD]">
@@ -229,4 +230,5 @@
             </div>
         </div>
     </div>
+   </div>
 </template>

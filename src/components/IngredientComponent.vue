@@ -3,7 +3,7 @@
 </script>
 
 <template>
-    <div class="flex justify-center">
+    <div class="flex justify-center mt-[70px]">
         <div class="w-full max-w-[1280px] flex flex-col lg:flex-row gap-10">
             <div class="w-full lg:w-[840px]">
                 <div class="w-[184px] h-[44px]">

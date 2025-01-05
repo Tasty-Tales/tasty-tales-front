@@ -1,9 +1,15 @@
 <script setup>
-
+import Footer from "@/components/Footer.vue"
+import CheckoutRecipes from "@/components/CheckoutRecipes.vue"
+import SubscribeCard from "@/components/SubscribeCard.vue"
+import QuestionAnswer from "@/components/QuestionAnswer.vue"
+import Navbar from "@/components/Navbar.vue"
 </script>
 
 <template>
-<div class="flex justify-center mt-[100px]">
+<div>
+    <Navbar/>
+    <div class="flex justify-center mt-[100px]">
     <div class="w-[1280px] h-[1000px]">
         <div class="w-[1221px] h-[253px] flex flex-col items-center">
             <div class="w-[1221px] h-[77px]">
@@ -32,5 +38,10 @@
             <img src="@/assets/image/chef-01.svg" alt="Chef">
         </div>
     </div>
+</div>
+<QuestionAnswer/>
+<SubscribeCard/>
+<CheckoutRecipes/>
+<Footer/>
 </div>
 </template>

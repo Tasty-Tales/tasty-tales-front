@@ -1,10 +1,17 @@
 <script setup>
-
+import Footer from "@/components/Footer.vue"
+import RecommendationComponent from "@/components/RecommendationComponent.vue"
+import SubscribeCard from "@/components/SubscribeCard.vue"
+import DirectionsComponent from "@/components/DirectionsComponent.vue"
+import IngredientComponent from "@/components/IngredientComponent.vue"
+import Navbar from "@/components/Navbar.vue"
 </script>
 
 <template>
-   <div class="flex justify-center">
-       <div class="w-[1280px] h-[1003px]">
+   <div>
+    <navbar/>
+    <div class="flex justify-center">
+       <div class="w-[1280px] h-[1003px] mt-[100px]">
            <div class="w-full h-[175px] flex justify-between items-center">
                <div class="w-[777px] h-[175px] relative">
                    <div class="w-full h-[77px]">
@@ -143,5 +150,11 @@
                </p>
            </div>
        </div>
+   </div>
+   <IngredientComponent/>
+   <DirectionsComponent/>
+   <SubscribeCard/>
+   <RecommendationComponent/>
+   <Footer/>
    </div>
 </template>

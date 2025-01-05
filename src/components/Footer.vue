@@ -24,7 +24,7 @@
                 </ul>
             </div>
         </div>
-        <div class="w-full border-t-[1px] border-t-[#0000001A] mt-[20px] sm:mt-[30px]"></div>
+        <div class="w-full border-t-[1px] border-t-[#0000001A] mt-[20px] sm:mt-[35px]"></div>
         <div class="w-full flex justify-center items-center mt-[30px] sm:mt-[65px]">
             <p class="text-[14px] sm:text-[18px] font-normal leading-[20px] sm:leading-[22.68px] tracking-[-0.02em] text-center">
                 © 2025 Flowbase. Powered by Webflow
