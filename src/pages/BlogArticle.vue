@@ -1,9 +1,13 @@
 <script setup>
-
+import Footer from "@/components/Footer.vue"
+import SubscribeCard from "@/components/SubscribeCard.vue"
+import Navbar from "@/components/Navbar.vue"
 </script>
 
 <template>
-    <div class="flex justify-center">
+   <div>
+    <Navbar/>
+    <div class="flex justify-center mt-[100px]">
         <div class="w-[840px] h-[289px] flex flex-col items-center">
             <div class="w-[385px] h-[77px]">
                 <h1 class="text-[64px] font-semibold leading-[77.45px] tracking-[-0.04em] text-center text-black">
@@ -277,4 +281,7 @@
             <p class="font-bold text-[18px] text-black leading-[21.78px] tracking-[-0.02em]">)</p>
         </div>
     </div>
+    <SubscribeCard/>
+    <Footer/>
+   </div>
 </template>

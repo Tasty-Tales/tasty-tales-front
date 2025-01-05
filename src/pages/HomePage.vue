@@ -6,6 +6,7 @@ import ChefComponent from "@/components/ChefComponent.vue"
 import InstagramComponent from "@/components/InstagramComponent.vue"
 import DeliciouseRecipes from "@/components/DeliciouseRecipes.vue"
 import SubscribeCard from "@/components/SubscribeCard.vue"
+import Footer from "@/components/Footer.vue"
 </script>
 
 <template>
@@ -62,5 +63,6 @@ import SubscribeCard from "@/components/SubscribeCard.vue"
         <instagram-component/>
         <deliciouse-recipes/>
         <subscribe-card/>
+        <Footer/>
     </div>
 </template>

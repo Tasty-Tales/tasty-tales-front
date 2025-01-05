@@ -29,10 +29,10 @@
                     </div>
                 </div>
             </div>
-            <div class="w-[409px] h-[400px] ml-11 absolute bottom-0 left-0 rounded-[60px] overflow-hidden">
+            <div class="w-[409px] h-[400px] ml-10 absolute bottom-0 left-0 rounded-[60px] overflow-hidden">
                 <img src="@/assets/image/food-image.svg" alt="Foods" class="w-full h-full object-cover">
             </div>
-            <div class="w-[300px] h-[300px] mr-12 absolute bottom-0 right-0 rounded-b-[60px] overflow-hidden">
+            <div class="w-[300px] h-[300px] mr-9 absolute bottom-0 right-0 rounded-b-[60px] overflow-hidden">
                 <img src="@/assets/image/food-image2.svg" alt="Foods2" class="shadow-[0px_10px_24px_0px_#0000001A] w-full h-full object-cover">
             </div>
         </div>

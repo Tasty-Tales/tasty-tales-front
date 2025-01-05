@@ -3,8 +3,8 @@
 </script>
 
 <template>
-<div class="ml-1">
-    <div class="w-[840px] h-[1387px]">
+<div class="ml-10 mt-[100px]">
+    <div class="w-[840px] h-[1220px]">
         <div class="w-[165px] h-[44px]">
             <h2 class="text-[36px] font-semibold leading-[43.57px] tracking-[-0.04em] text-left">
                 Directions

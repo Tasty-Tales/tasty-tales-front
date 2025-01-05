@@ -1,9 +1,14 @@
 <script setup>
-
+import Footer from "@/components/Footer.vue"
+import CheckoutRecipes from "@/components/CheckoutRecipes.vue"
+import SubscribeCard from "@/components/SubscribeCard.vue"
+import Navbar from "@/components/Navbar.vue"
 </script>
 
 <template>
-<div class="flex ml-12 items-center ">
+<div>
+    <Navbar/>
+    <div class="flex ml-12 items-center mt-[50px]">
     <div class="w-[1280px] h-[733px]">
     <div class="w-[1280px] h-[77px] mt-10 flex justify-center">
         <h1 class="font-semibold text-[64px] text-black leading-[77.45px] tracking-[-0.04em]">
@@ -77,5 +82,9 @@
     </div>
   </div>
 </div>
+</div>
+<SubscribeCard/>
+<CheckoutRecipes/>
+<Footer/>
 </div>
 </template>

@@ -1,9 +1,9 @@
 <script setup>
-import ContactUs from "@/pages/ContactUs.vue"
+import HomePage from "@/pages/HomePage.vue"
 </script>
 
 <template>
     <div>
-        <contact-us/>
+        <HomePage/>
     </div>
 </template>
