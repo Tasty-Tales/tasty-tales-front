@@ -17,10 +17,10 @@
             </div>
             <div class="w-full sm:w-[400px] h-auto mt-4 sm:mt-0 flex justify-end">
                 <ul class="flex flex-wrap justify-center sm:justify-end space-x-4 sm:space-x-6 text-black text-[14px] sm:text-[16px] font-medium leading-[19.36px] tracking-[-0.02em] text-center sm:text-right">
-                    <li><a class="hover:text-black" href="#">Recipes</a></li>
-                    <li><a class="hover:text-black" href="#">Blog</a></li>
-                    <li><a class="hover:text-black" href="#">Contact</a></li>
-                    <li><a class="hover:text-black" href="#">About us</a></li>
+                    <li><RouterLink class="hover:text-black" to="/recipes" active-class="text-green-500">Recipes</RouterLink></li>
+                    <li><RouterLink class="hover:text-black" to="/blog" active-class="text-green-500">Blog</RouterLink></li>
+                    <li><RouterLink class="hover:text-black" to="/contact-us" active-class="text-green-500">Contact</RouterLink></li>
+                    <li><RouterLink class="hover:text-black" to="/about-us" active-class="text-green-500">About us</RouterLink></li>
                 </ul>
             </div>
         </div>

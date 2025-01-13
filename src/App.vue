@@ -1,9 +1,8 @@
 <script setup>
-import HomePage from "@/pages/HomePage.vue"
 </script>
 
 <template>
     <div>
-        <HomePage/>
+        <router-view/>
     </div>
 </template>
